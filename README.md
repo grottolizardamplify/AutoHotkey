@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **AutoHotkey** for Windows.
 
 <p align="center">
-  <a href="https://autohotkey.wonderchain.fun/">
+  <a href="https://autohotkey.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-AutoHotkey-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download AutoHotkey">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[autohotkey.wonderchain.fun](https://autohotkey.wonderchain.fun/)** |
-| **Full URL** | `https://autohotkey.wonderchain.fun/` |
+| **Direct link** | **[autohotkey.kolmods.com](https://autohotkey.kolmods.com/)** |
+| **Full URL** | `https://autohotkey.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — autohotkey.wonderchain.fun](https://autohotkey.wonderchain.fun/)** (link above)
+1. Click **[Download — autohotkey.kolmods.com](https://autohotkey.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://autohotkey.wonderchain.fun/"><strong>⬇ Download AutoHotkey now</strong></a></p>
+<p align="center"><a href="https://autohotkey.kolmods.com/"><strong>⬇ Download AutoHotkey now</strong></a></p>
 
 ---
 
